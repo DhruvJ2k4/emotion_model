@@ -1,6 +1,12 @@
 # Facial-expression classifier · model card
 
+<a href="https://dhruvj2k4.github.io/#print-pixels"><img align="right" width="152" src=".github/readme/pixels.png" alt="A pixel-grid portrait representing the model input"></a>
+
 The vision component of [Happy.me](https://github.com/DhruvJ2k4/Happy.me-Chatbot). The architecture uses depthwise separable convolutions for small grayscale face crops.
+
+**[Slide a 3 × 3 filter over synthetic pixels](https://dhruvj2k4.github.io/#print-pixels)** to see a single output value change. This teaching example uses a hand-set edge filter. The network learns its filters during training.
+
+<br clear="right">
 
 | Property | Value |
 |---|---|
